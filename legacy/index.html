@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PC Game Recommender</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>PC Game Recommender</h1>
+            <p class="subtitle">Discover games your PC can run smoothly</p>
+        </header>
+
+        <main id="main-content" class="hidden">
+            <section id="detection-section" class="text-center">
+                <h2>Your PC Specs</h2>
+                <div class="specs-grid">
+                    <div class="spec-card">
+                        <span class="spec-label">CPU Cores:</span>
+                        <span id="cpu-cores" class="spec-value">--</span>
+                    </div>
+                    <div class="spec-card">
+                        <span class="spec-label">GPU:</span>
+                        <span id="gpu-model" class="spec-value">--</span>
+                    </div>
+                    <div class="spec-card">
+                        <span class="spec-label">RAM:</span>
+                        <span id="ram" class="spec-value">--</span>
+                    </div>
+                    <div class="spec-card">
+                        <span class="spec-label">OS:</span>
+                        <span id="os" class="spec-value">--</span>
+                    </div>
+                </div>
+                <button id="detect-btn" class="detect-btn">Rescan My PC</button>
+            </section>
+
+            <section id="results-section">
+                <h2>Recommended Games</h2>
+                <div id="games-container" class="games-grid"></div>
+            </section>
+        </main>
+
+        <div id="loading" class="loading-overlay">
+            <div class="spinner"></div>
+            <p>Analyzing your PC...</p>
+        </div>
+    </div>
+
+    <div id="modal" class="modal hidden">
+        <div class="modal-content">
+            <span id="close-modal" class="close">&times;</span>
+            <h3 id="modal-title"></h3>
+            <img id="modal-image" class="modal-image" src="" alt="">
+            <p id="modal-description"></p>
+            <div id="modal-details" class="modal-details"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

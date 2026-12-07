@@ -1,0 +1,92 @@
+[
+  {
+    "title": "Stardew Valley",
+    "minCores": 2,
+    "minGpuToken": "intel hd 4000",
+    "minRam": 4,
+    "minOs": "Win32",
+    "description": "A charming farming RPG where you can grow crops, raise animals, and build relationships. Perfect for casual play.",
+    "image": "https://images.unsplash.com/photo-1568803754341-9b0bcc7c2da3?auto=format&fit=crop&w=300&q=60"
+  },
+  {
+    "title": "Hollow Knight",
+    "minCores": 2,
+    "minGpuToken": "geforce gtx 660",
+    "minRam": 4,
+    "minOs": "Win32",
+    "description": "Explore a vast, hand‑drawn insect kingdom. Stylish platforming and challenging combat await.",
+    "image": "https://images.unsplash.com/photo-1583330899031-f3b8a4c1ca62?auto=format&fit=crop&w=300&q=60"
+  },
+  {
+    "title": "Celeste",
+    "minCores": 2,
+    "minGpuToken": "integrated graphics",
+    "minRam": 2,
+    "minOs": "Win32",
+    "description": "Precision platformer starring a climbing cat. Features tight controls and a moving story.",
+    "image": "https://images.unsplash.com/photo-1551659917-99996d294901?auto=format&fit=crop&w=300&q=60"
+  },
+  {
+    "title": "Valorant",
+    "minCores": 4,
+    "minGpuToken": "nvidia geforce gt 730",
+    "minRam": 8,
+    "minOs": "Win32",
+    "description": "Team‑based tactical shooter from Riot Games. Requires a bit more power for smooth play.",
+    "image": "https://images.unsplash.com/photo-1555275155-577d7b546e99?auto=format&fit=crop&w=300&q=60"
+  },
+  {
+    "title": "The Witcher 3: Wild Hunt",
+    "minCores": 4,
+    "minGpuToken": "geforce gt x 1050",
+    "minRam": 6,
+    "minOs": "Win32",
+    "description": "An open‑world, story‑driven RPG. Rich narrative with massive environments.",
+    "image": "https://images.unsplash.com/photo-1556362616-8bf3bf5b6a1a?auto=format&fit=crop&w=300&q=60"
+  },
+  {
+    "title": "Minecraft",
+    "minCores": 2,
+    "minGpuToken": "integrated graphics",
+    "minRam": 4,
+    "minOs": "Win32",
+    "description": "Block‑building sandbox. Runs on almost any machine, highly scalable.",
+    "image": "https://images.unsplash.com/photo-1522645549998-a18c8d3b58b5?auto=format&fit=crop&w=300&q=60"
+  },
+  {
+    "title": "Fortnite",
+    "minCores": 4,
+    "minGpuToken": "geforce gt 1030",
+    "minRam": 8,
+    "minOs": "Win32",
+    "description": "Battle‑royale shooter with building mechanics. Needs decent graphics for 60 FPS.",
+    "image": "https://images.unsplash.com/photo-1516265078815-5c9c2e0eab4b?auto=format&fit=crop&w=300&q=60"
+  },
+  {
+    "title": "Doom Eternal",
+    "minCores": 6,
+    "minGpuToken": "geforce rt x 2060",
+    "minRam": 16,
+    "minOs": "Win32",
+    "description": "Fast‑paced first‑person shooter. High hardware demand for ultra settings.",
+    "image": "https://images.unsplash.com/photo-1515949398643-e4e018a2ka77?auto=format&fit=crop&w=300&q=60"
+  },
+  {
+    "title": "Among Us",
+    "minCores": 2,
+    "minGpuToken": "integrated graphics",
+    "minRam": 2,
+    "minOs": "Win32",
+    "description": "Social deduction game. Runs on minimal specs, great for multiplayer.",
+    "image": "https://images.unsplash.com/photo-1520735403983-12d3a4c8cf7b?auto=format&fit=crop&w=300&q=60"
+  },
+  {
+    "title": "Cyberpunk 2077",
+    "minCores": 8,
+    "minGpuToken": "geforce rtx 660",
+    "minRam": 16,
+    "minOs": "Win32",
+    "description": "Narrative‑driven open world set in a dystopian future. Requires high‑end hardware.",
+    "image": "https://images.unsplash.com/photo-1596764566292-d91a940b4940?auto=format&fit=crop&w=300&q=60"
+  }
+]
